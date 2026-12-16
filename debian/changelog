@@ -1,3 +1,11 @@
+gbinder-python (1.3.1+stone1) unstable; urgency=medium
+
+  * stone-droidian's build, in place of Droidian's 1.1.2: LocalObject.set_stability()
+    (VINTF AIDL HALs served from Python, the Android GNSS bridge), and giuliac-ut's
+    five fixes (signed append_int32/64, null objects, handler and callback lifetimes).
+
+ -- stone-droidian <stone@localhost>  Wed, 16 Dec 2026 16:00:00 -0500
+
 gbinder-python (1.3.1) bullseye; urgency=medium
 
   [ Alessandro Astone ]
